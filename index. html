@@ -1,0 +1,82 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Fleet Management System</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f1f5f9;
+            margin: 0;
+            padding: 20px;
+        }
+
+        header {
+            background: #172554;
+            color: white;
+            padding: 20px;
+            text-align: center;
+            border-radius: 10px;
+        }
+
+        .container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+            gap: 15px;
+            margin-top: 20px;
+        }
+
+        .card {
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px #00000015;
+        }
+
+        .card h3 {
+            color: #2563eb;
+        }
+
+        button {
+            background: #2563eb;
+            color: white;
+            border: none;
+            padding: 12px;
+            border-radius: 6px;
+            margin-top: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Fleet Management System</h1>
+    <p>Manage Vehicles, Drivers and Maintenance</p>
+</header>
+
+<div class="container">
+
+    <div class="card">
+        <h3>Vehicles</h3>
+        <h2>25</h2>
+        <p>Total Vehicles</p>
+    </div>
+
+    <div class="card">
+        <h3>Drivers</h3>
+        <h2>18</h2>
+        <p>Total Drivers</p>
+    </div>
+
+    <div class="card">
+        <h3>Maintenance</h3>
+        <h2>5</h2>
+        <p>Pending Services</p>
+    </div>
+
+</div>
+
+</body>
+</html>
