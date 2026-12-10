@@ -1,83 +1,176 @@
 
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <link rel="stylesheet" href="style.css">
-    <title>Fleet Management System</title>
+    <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            background: #f1f5f9;
-            margin: 0;
-            padding: 20px;
-        }
-
-        header {
-            background: #172554;
-            color: white;
-            padding: 20px;
-            text-align: center;
-            border-radius: 10px;
-        }
-
-        .container {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
-            gap: 15px;
-            margin-top: 20px;
-        }
-
-        .card {
-            background: white;
-            padding: 20px;
-            border-radius: 10px;
-            box-shadow: 0 2px 8px #00000015;
-        }
-
-        .card h3 {
-            color: #2563eb;
-        }
-
-        button {
-            background: #2563eb;
-            color: white;
-            border: none;
-            padding: 12px;
-            border-radius: 6px;
-            margin-top: 10px;
-        }
-    </style>
+    <title>FleetPro - Fleet Management System</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-<header>
-    <h1>Fleet Management System</h1>
-    <p>Manage Vehicles, Drivers and Maintenance</p>
-</header>
+    <!-- Sidebar Navigation -->
+    <nav class="sidebar">
+        <div class="brand">🚛 FleetPro</div>
 
-<div class="container">
+        <ul class="nav-links">
+            <li><a href="#dashboard">Dashboard</a></li>
+            <li><a href="#vehicles">Vehicles</a></li>
+            <li><a href="#drivers">Drivers</a></li>
+            <li><a href="#maintenance">Maintenance</a></li>
+            <li><a href="#fuel">Fuel</a></li>
+            <li><a href="#reports">Reports</a></li>
+        </ul>
+    </nav>
 
-    <div class="card">
-        <h3>Vehicles</h3>
-        <h2>25</h2>
-        <p>Total Vehicles</p>
-    </div>
+    <!-- Main Content -->
+    <main class="main-content">
 
-    <div class="card">
-        <h3>Drivers</h3>
-        <h2>18</h2>
-        <p>Total Drivers</p>
-    </div>
+        <header class="top-bar">
+            <h1>Fleet Management Dashboard</h1>
+            <p>Welcome to FleetPro Management System</p>
+        </header>
 
-    <div class="card">
-        <h3>Maintenance</h3>
-        <h2>5</h2>
-        <p>Pending Services</p>
-    </div>
+        <!-- Dashboard -->
+        <section id="dashboard">
+            <h2>Dashboard Overview</h2>
 
-</div>
-<script src="script.js"></script>
+            <div class="container">
+                <div class="card">
+                    <h3>Total Vehicles</h3>
+                    <h2>10</h2>
+                </div>
+
+                <div class="card">
+                    <h3>Active Vehicles</h3>
+                    <h2>7</h2>
+                </div>
+
+                <div class="card">
+                    <h3>Total Drivers</h3>
+                    <h2>8</h2>
+                </div>
+
+                <div class="card">
+                    <h3>Pending Maintenance</h3>
+                    <h2>3</h2>
+                </div>
+            </div>
+        </section>
+
+        <!-- Vehicles -->
+        <section id="vehicles">
+            <h2>Vehicle List</h2>
+
+            <table>
+                <tr>
+                    <th>Vehicle ID</th>
+                    <th>Vehicle Number</th>
+                    <th>Model</th>
+                    <th>Status</th>
+                </tr>
+
+                <tr>
+                    <td>V001</td>
+                    <td>TN 01 AB 1234</td>
+                    <td>Tata Ace</td>
+                    <td>Active</td>
+                </tr>
+
+                <tr>
+                    <td>V002</td>
+                    <td>TN 02 CD 5678</td>
+                    <td>Ashok Leyland</td>
+                    <td>Active</td>
+                </tr>
+
+                <tr>
+                    <td>V003</td>
+                    <td>TN 03 EF 9012</td>
+                    <td>Mahindra Bolero</td>
+                    <td>Inactive</td>
+                </tr>
+            </table>
+        </section>
+
+        <!-- Drivers -->
+        <section id="drivers">
+            <h2>Driver List</h2>
+
+            <table>
+                <tr>
+                    <th>Driver ID</th>
+                    <th>Name</th>
+                    <th>Assigned Vehicle</th>
+                </tr>
+
+                <tr>
+                    <td>D001</td>
+                    <td>Arun</td>
+                    <td>V001</td>
+                </tr>
+
+                <tr>
+                    <td>D002</td>
+                    <td>Kumar</td>
+                    <td>V002</td>
+                </tr>
+
+                <tr>
+                    <td>D003</td>
+                    <td>Ravi</td>
+                    <td>V003</td>
+                </tr>
+            </table>
+        </section>
+
+        <!-- Maintenance -->
+        <section id="maintenance">
+            <h2>Maintenance Schedule</h2>
+
+            <table>
+                <tr>
+                    <th>Vehicle</th>
+                    <th>Service Date</th>
+                    <th>Details</th>
+                    <th>Status</th>
+                </tr>
+
+                <tr>
+                    <td>V001</td>
+                    <td>12-12-2026</td>
+                    <td>Oil Service</td>
+                    <td>Pending</td>
+                </tr>
+
+                <tr>
+                    <td>V002</td>
+                    <td>14-12-2026</td>
+                    <td>General Checkup</td>
+                    <td>Completed</td>
+                </tr>
+            </table>
+        </section>
+
+        <!-- Fuel -->
+        <section id="fuel">
+            <h2>Fuel Management</h2>
+            <p>Fuel records and consumption details will be managed here.</p>
+        </section>
+
+        <!-- Reports -->
+        <section id="reports">
+            <h2>Fleet Reports</h2>
+            <p>Total Vehicles: 10</p>
+            <p>Active Vehicles: 7</p>
+            <p>Total Drivers: 8</p>
+            <p>Pending Maintenance: 3</p>
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+
 </body>
 </html>
