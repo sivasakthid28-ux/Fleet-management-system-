@@ -1,7 +1,7 @@
 
 // FleetPro - Fleet Management System
 
-// Sample vehicle data
+// Vehicle Information
 let vehicles = [
     {
         id: "V001",
@@ -23,7 +23,7 @@ let vehicles = [
     }
 ];
 
-// Sample driver data
+// Driver Information
 let drivers = [
     {
         id: "D001",
@@ -42,7 +42,22 @@ let drivers = [
     }
 ];
 
-// Display welcome message
-console.log("Welcome to FleetPro!");
+// Maintenance Information
+let maintenance = [
+    {
+        vehicle: "V001",
+        service: "Oil Service",
+        status: "Pending"
+    },
+    {
+        vehicle: "V002",
+        service: "General Checkup",
+        status: "Completed"
+    }
+];
+
+// Dashboard Summary
+console.log("Welcome to FleetPro");
 console.log("Total Vehicles:", vehicles.length);
 console.log("Total Drivers:", drivers.length);
+console.log("Maintenance Records:", maintenance.length);
