@@ -1,5 +1,5 @@
 
-/* FleetPro - Website Design */
+/* FleetPro - Navy Blue and White Theme */
 
 * {
     margin: 0;
@@ -9,8 +9,8 @@
 
 body {
     font-family: Arial, sans-serif;
-    background: #f4f7fc;
-    color: #222;
+    background: #f1f5f9;
+    color: #1e293b;
 }
 
 .sidebar {
@@ -19,6 +19,8 @@ body {
     background: #102a43;
     color: white;
     position: fixed;
+    top: 0;
+    left: 0;
     padding: 25px 15px;
 }
 
@@ -33,36 +35,94 @@ body {
 }
 
 .nav-links li {
-    margin: 20px 0;
+    margin: 22px 0;
 }
 
 .nav-links a {
     color: white;
     text-decoration: none;
     font-size: 16px;
+    display: block;
+    padding: 10px;
+    border-radius: 6px;
 }
 
 .nav-links a:hover {
-    color: #8ec5ff;
+    background: #2563eb;
 }
 
 .main-content {
     margin-left: 230px;
-    padding: 30px;
+    padding: 25px;
 }
 
 .top-bar {
     background: white;
-    padding: 20px;
+    padding: 25px;
     border-radius: 10px;
     margin-bottom: 25px;
+    border-left: 5px solid #2563eb;
+}
+
+.top-bar p {
+    margin-top: 8px;
+    color: #64748b;
 }
 
 section {
     background: white;
     padding: 25px;
-    margin-bottom: 20px;
+    margin-bottom: 25px;
     border-radius: 10px;
+    box-shadow: 0 2px 8px #00000010;
+}
+
+section h2 {
+    color: #102a43;
+    margin-bottom: 20px;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 15px;
+}
+
+.card {
+    background: #f1f5f9;
+    padding: 20px;
+    border-radius: 10px;
+    border-bottom: 4px solid #2563eb;
+}
+
+.card h3 {
+    color: #475569;
+    font-size: 15px;
+}
+
+.card h2 {
+    color: #2563eb;
+    margin-top: 12px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th {
+    background: #102a43;
+    color: white;
+    padding: 12px;
+}
+
+td {
+    padding: 12px;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+tr:hover {
+    background: #f1f5f9;
 }
 
 @media (max-width: 700px) {
@@ -74,11 +134,20 @@ section {
 
     .nav-links li {
         display: inline-block;
-        margin: 10px;
+        margin: 5px;
     }
 
     .main-content {
         margin-left: 0;
+        padding: 12px;
+    }
+
+    section {
         padding: 15px;
+        overflow-x: auto;
+    }
+
+    table {
+        min-width: 500px;
     }
 }
